@@ -21,8 +21,9 @@ Extra param `:avatar` which is a file upload can be included to add a new profil
 Returns all information regarding a particular customer, including the avatar url image. 
 Json keys returned are `avatar` and `record`.
 
+ ```
 {
-    "avatar": http://localhost:3000/avatar_link...,
+    "avatar": "http://localhost:3000/avatar_link...",
     "record": {
         id: 1,
         "name": "name",
@@ -33,7 +34,7 @@ Json keys returned are `avatar` and `record`.
         "updated_at: "date"
     }
 }
-
+```
 
 ## PUT /customers/:id
 
