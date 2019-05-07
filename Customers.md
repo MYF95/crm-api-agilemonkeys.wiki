@@ -10,7 +10,7 @@
 * avatar `file`: avatar file of the customer. A default is set in case no avatar is provided when creating a new record
 
 ## GET /customers
-Returns a list of all customers
+Returns a list of all customers.
 Does not include the avatar file for the customer
 
  ```
