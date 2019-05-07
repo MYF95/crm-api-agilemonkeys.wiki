@@ -10,8 +10,8 @@
 * avatar `file`: avatar file of the customer. A default is set in case no avatar is provided when creating a new record
 
 ## GET /customers
-Returns a list of all customers.
-Does not include the avatar file for the customer
+Returns a list of all customers.\
+Does not include the avatar file for the customer.
 
  ```
 [
@@ -37,7 +37,7 @@ Does not include the avatar file for the customer
 ```
 
 ## POST /customers
-Creates a new customer with the params provided. 
+Creates a new customer with the params provided. \
 Extra param `:avatar` which is a file upload can be included to add a new profile image for the customer.
 
 ## GET /customers/:id
