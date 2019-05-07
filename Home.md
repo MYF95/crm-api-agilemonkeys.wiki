@@ -1,4 +1,4 @@
 Welcome to the crm-api-agilemonkeys wiki!
 
-Here we will add documentation regarding the different consumable resources used in the project.
+In here you will find information regarding different resources in our API
 
