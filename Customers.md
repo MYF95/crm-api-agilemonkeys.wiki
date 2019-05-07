@@ -13,6 +13,29 @@
 Returns a list of all customers
 Does not include the avatar file for the customer
 
+ ```
+[
+    {
+        id: 1,
+        "name": "name",
+        "surname": "surname",
+        "created_by": "1",
+        "updated_by": "1",
+        "created_at: "date",
+        "updated_at: "date"
+    },
+    {
+        id: 2,
+        "name": "name",
+        "surname": "surname",
+        "created_by": "1",
+        "updated_by": "1",
+        "created_at: "date",
+        "updated_at: "date"
+    }
+]
+```
+
 ## POST /customers
 Creates a new customer with the params provided. 
 Extra param `:avatar` which is a file upload can be included to add a new profile image for the customer.
