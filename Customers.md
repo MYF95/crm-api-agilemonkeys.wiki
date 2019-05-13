@@ -62,8 +62,10 @@ Json keys returned are `avatar` and `record`.
 ```
 
 ## PUT /customers/:id
-Updates a customer data with the appropiate params
+Replaces a customer data with a new object including the new appropiate params
 
+## PATCH /customers/:id
+Updates a customer data with the appropiate params
 
 ## DELETE /customers/:id
 Deletes a selected customer from the database
