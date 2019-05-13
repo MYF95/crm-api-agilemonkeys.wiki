@@ -1,4 +1,6 @@
 # Customers
+To access the customer endpoints, we first have to authenticate ourselves by adding the Authorization header with our user token.
+
 ### Customer attributes:
 * id `integer`: unique identifier. Provided by default by rails
 * name `string`: name of the customer
