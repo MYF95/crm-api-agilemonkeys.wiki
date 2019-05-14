@@ -93,9 +93,11 @@ Returns basic information on the user, with the following format:
 ```
 ### PATCH /user/:id
 Updates an existing user by id parameter. \
+Changing an user status to admin can be done through here.
 
 ### PUT /user/:id
 Replaces an user data with a new object including the new appropiate params. \
+Changing an user status to admin can be done through here.
 
 ### DELETE /user/:id
 Deletes the selected user from the database.
