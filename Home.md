@@ -5,6 +5,7 @@ In here you will find information regarding different resources in our API
 Resources in our API:
 
 * [Customers](https://github.com/MYF95/crm-api-agilemonkeys/wiki/Customers)
+* [Users](https://github.com/MYF95/crm-api-agilemonkeys/wiki/Users)
 
 Other resources:
 * [Using Postman](https://github.com/MYF95/crm-api-agilemonkeys/wiki/Postman)
