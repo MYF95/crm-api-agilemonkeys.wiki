@@ -23,8 +23,8 @@ Does not include the avatar file for the customer.
         "surname": "surname",
         "created_by": "1",
         "updated_by": "1",
-        "created_at: "date",
-        "updated_at: "date"
+        "created_at: "datetime",
+        "updated_at: "datetime"
     },
     {
         id: 2,
@@ -32,8 +32,8 @@ Does not include the avatar file for the customer.
         "surname": "surname",
         "created_by": "1",
         "updated_by": "1",
-        "created_at: "date",
-        "updated_at: "date"
+        "created_at: "datetime",
+        "updated_at: "datetime"
     }
 ]
 ```
@@ -55,8 +55,8 @@ Json keys returned are `avatar` and `record`.
         "surname": "surname",
         "created_by": "1",
         "updated_by": "1",
-        "created_at: "date",
-        "updated_at: "date"
+        "created_at: "datetime",
+        "updated_at: "datetime"
     }
 }
 ```
