@@ -74,7 +74,7 @@ end
 [Github issue regarding the usage of Devise-JWT token](https://github.com/waiting-for-dev/devise-jwt/issues/76
 )
 
-TODO - Write steps and config needed to use it
+With the previous configuration set in place, we can call to `request.env['warden-jwt_auth.token']` to get the authorization token and use it as authorization.
 
 ## TODO - Additional configuration that was done in the project
 
