@@ -41,7 +41,7 @@ Does not include the avatar file for the customer.
 ## POST /customers
 Creates a new customer with the params provided. \
 Extra param `:avatar` which is a file upload can be included to add a new profile image for the customer. \
-`created_by` field gets updated by the `id` of the `current_user`.
+The `created_by` field gets updated by the `id` of the `current_user`.
 
 ## GET /customers/:id
 Returns all information regarding a particular customer, including the avatar url image. 
