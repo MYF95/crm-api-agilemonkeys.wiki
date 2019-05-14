@@ -40,7 +40,8 @@ Does not include the avatar file for the customer.
 
 ## POST /customers
 Creates a new customer with the params provided. \
-Extra param `:avatar` which is a file upload can be included to add a new profile image for the customer.
+Extra param `:avatar` which is a file upload can be included to add a new profile image for the customer. \
+`created_by` field gets updated by the `id` of the `current_user`.
 
 ## GET /customers/:id
 Returns all information regarding a particular customer, including the avatar url image. 
@@ -49,7 +50,7 @@ Json keys returned are `avatar` and `record`.
  ```
 {
     "avatar": "http://localhost:3000/avatar_link...",
-    "record": {
+    "customer": {
         id: 1,
         "name": "name",
         "surname": "surname",
@@ -62,10 +63,12 @@ Json keys returned are `avatar` and `record`.
 ```
 
 ## PATCH /customers/:id
-Updates a customer data with the appropiate params
+Updates a customer data with the appropiate params. \
+Includes as param `updated_by` using the `id` of the `current_user`.
 
 ## PUT /customers/:id
-Replaces a customer data with a new object including the new appropiate params
+Replaces a customer data with a new object including the new appropiate params. \
+Includes as param `updated_by` using the `id` of the `current_user`.
 
 ## DELETE /customers/:id
-Deletes a selected customer from the database
+Deletes a selected customer from the database.
