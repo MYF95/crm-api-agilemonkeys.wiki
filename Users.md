@@ -2,7 +2,7 @@
 Users on the api, where a user can manage customer information. \
 To be able to use api functionality, a user must first create a new account to obtain authorization in the system. \
 User management can only be done by admin users. \
-An initial admin user is provided for testing purposes in the initial seeding of the database.: 
+An initial admin user is provided for testing purposes in the initial seeding of the database: 
 * email: admin@test.com
 * password: password 
 
