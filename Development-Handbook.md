@@ -79,4 +79,15 @@ With the previous configuration set in place, we can call to `request.env['warde
 ## TODO - Additional configuration that was done in the project
 
 ## Cors
-TODO - Look material used for cors, and why it's needed.
+Inside the `cors.rb` file, we just uncomment the block of code regarding activating Cors, and change the origins to '*', since in this case we don't care about where the origin is from (including localhost).
+
+```
+Rails.application.config.middleware.insert_before 0, Rack::Cors do
+  allow do
+    origins '*'
+    resource '*',
+      headers: :any,
+      methods: [:get, :post, :put, :patch, :delete, :options, :head]
+  end
+end
+```
