@@ -8,8 +8,12 @@ Workarounds, small tips that are overlooked in some of the [guides provided](htt
 TODO - Write steps done to use it
 
 ## Configuration and steps done to use Devise-JWT
-[Devise-JWT github page](https://github.com/waiting-for-dev/devise-jwt)
+[Devise-JWT github page](https://github.com/waiting-for-dev/devise-jwt) \
 jwt_blacklist.rb name file is important.
+
+### Using the token from Devise-JWT
+[Github issue regarding the usage of Devise-JWT token](https://github.com/waiting-for-dev/devise-jwt/issues/76
+)
 
 TODO - Write steps and config needed to use it
 
