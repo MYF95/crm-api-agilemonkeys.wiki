@@ -6,7 +6,7 @@ Here we will add some tips or frequently asked questions regarding how to test c
 To be able to send JSON as a paremeter, we need to add inside the body tab of the request a raw body, and select the JSON type of text. This will automatically add into our header a Content-Type of `application/json`. \
 In the text field, we simply add JSON with the keys and values we want
 
-[JSON request example]
+![JSON request](https://github.com/MYF95/crm-api-agilemonkeys/blob/master/public/postman/posting_json.png)
 
 ## Adding an authorization token to our requests
 Given we have obtained our authorization token, we simply have to head over the `Authorization` tab and select `Bearer token` in the type dropdown. There, we will add our token to the field on the right, which will make our requests use the token.
