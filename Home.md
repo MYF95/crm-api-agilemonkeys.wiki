@@ -8,5 +8,5 @@ Resources in our API:
 * [Users](https://github.com/MYF95/crm-api-agilemonkeys/wiki/Users)
 
 Other resources:
-* [Tutorials and guide materials](https://github.com/MYF95/crm-api-agilemonkeys/wiki/Resources)
+* [Tutorials and guide materials](https://github.com/MYF95/crm-api-agilemonkeys/wiki/Guide-Resources)
 * [Using Postman](https://github.com/MYF95/crm-api-agilemonkeys/wiki/Postman)
