@@ -23,6 +23,7 @@ We use avatar as a key, since it's the one defined inside our api, and proceed t
 As the last step, we simply upload the image we want and proceed to fill the rest of the params based on the request we want.
 
 ## Using another version of the API
-Our API has a test v2 set in place, where we can do a GET /customers request given we have an authorization token. To be able to do this request and check it works, we have to add inside the `Headers` tab and add a new key of `Accept` with a value of `application/vnd.customers.v#{version}+json`.
+Our API has a test v2 set in place, where we can do a GET /customers request given we have an authorization token. To be able to do this request and check it works, we have to add inside the `Headers` tab and add a new key of `Accept` with a value of \
+`application/vnd.customers.v#{version}+json`.
 
 ![V2 API test](https://github.com/MYF95/crm-api-agilemonkeys/blob/master/public/postman/api_v2.png)
