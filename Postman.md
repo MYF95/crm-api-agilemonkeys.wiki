@@ -2,6 +2,8 @@
 We are currently using Postman to check and test any requests to our API. \
 Here we will add some tips or frequently asked questions regarding how to test certain endpoints.
 
+## Making requests by sending JSON parameter
+
 ## Uploading a file via params
 To upload a file for our customers avatars, we need to add inside the body of our request a new `avatar`key.
 
