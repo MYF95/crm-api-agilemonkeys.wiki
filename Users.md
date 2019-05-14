@@ -41,13 +41,57 @@ Where the Authentication token is meant to be attached in the Authorization head
 Token is set to expire at **30 mins**, after which another login should be performed.
 
 ### DELETE /logout
+Returns no_content response. Since we are using tokens to authorize actions, our current way to "logout" is by letting the token expire. /
+Considerations regarding the expiration time on the token could vary depending on user feedback.
+
 ### POST /signup
+Used to create a new user account for our system. /
+Requires an unique email and a password with at least 6 characters. /
+On success, returns user id and email. /
+On failure, returns a JSON with details regarding the errors.
 
 ## User endpoints
 ### GET /users
+Returns a list of all users.
+```
+[
+   {
+       id: 1,
+       "email": "email",
+       "created_at: "datetime",
+       "updated_at: "datetime"
+   },
+   {
+       id: 2,
+       "email": "email",
+       "created_at: "datetime",
+       "updated_at: "datetime"
+   }
+]
+```
 ### POST /users
-### GET /user/:id
-### PATCH /user/:id
-### PUT /user/:id
-### DELETE /user/:id
+Creates a new user. /
+Action reserved for an admin user, which will be defined later. /
+Requires a new email and a password with at least 6 characters.
 
+### GET /user/:id
+Returns basic information on the user, with the following format:
+```
+{
+   id: 1,
+   "email": "email",
+   "created_at: "datetime",
+   "updated_at: "datetime"
+}
+```
+### PATCH /user/:id
+Updates an existing user by id parameter. /
+Updated on another user should only be done by an admin user or itself.
+
+### PUT /user/:id
+Replaces an user data with a new object including the new appropiate params. /
+Updated on another user should only be done by an admin user or itself.
+
+### DELETE /user/:id
+Deletes the selected user from the database.
+Deleting another user should only be done by an admin user or itself.
