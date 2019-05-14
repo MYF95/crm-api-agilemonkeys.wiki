@@ -3,8 +3,8 @@ Users on the api, where a user can manage customer information. \
 To be able to use api functionality, a user must first create a new account to obtain authorization in the system. \
 User management can only be done by admin users. \
 An initial admin user is provided for testing purposes in the initial seeding of the database: 
-* email: admin@test.com
-* password: password 
+* Email: 'admin@test.com'
+* Password: 'password'
 
 ## User attributes:
 * id `integer`: Unique identifier. Provided by default by rails
@@ -45,7 +45,7 @@ Where the Authentication token is meant to be attached in the Authorization head
 Token is set to expire at **30 mins**, after which another login should be performed.
 
 ### DELETE /logout
-Returns no_content response. Since we are using tokens to authorize actions, our current way to "logout" is by letting the token expire. \
+Not in use right now. Since we are using tokens to authorize actions, our current way to "logout" is by letting the token expire. \
 Considerations regarding the expiration time on the token could vary depending on user feedback.
 
 ### POST /signup
@@ -63,13 +63,15 @@ Returns a list of all users.
        id: 1,
        "email": "email",
        "created_at: "datetime",
-       "updated_at: "datetime"
+       "updated_at: "datetime",
+       "admin": "true"
    },
    {
        id: 2,
        "email": "email",
        "created_at: "datetime",
-       "updated_at: "datetime"
+       "updated_at: "datetime",
+       "admin": "false"
    }
 ]
 ```
@@ -85,17 +87,15 @@ Returns basic information on the user, with the following format:
    id: 1,
    "email": "email",
    "created_at: "datetime",
-   "updated_at: "datetime"
+   "updated_at: "datetime",
+   "admin": "true"
 }
 ```
 ### PATCH /user/:id
 Updates an existing user by id parameter. \
-Updated on another user should only be done by an admin user or itself.
 
 ### PUT /user/:id
 Replaces an user data with a new object including the new appropiate params. \
-Updated on another user should only be done by an admin user or itself.
 
 ### DELETE /user/:id
 Deletes the selected user from the database.
-Deleting another user should only be done by an admin user or itself.
