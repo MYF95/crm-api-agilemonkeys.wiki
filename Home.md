@@ -2,13 +2,13 @@
 
 In here you will find information regarding different resources in our API
 
-## [Quick Start](https://github.com/MYF95/crm-api-agilemonkeys/wiki/Quick-Start)
-
 Initial admin account generated from seeds:
 * Email: admin@test.com
 * Password: password
 
 The current version of the API is V1, which is the default. More information regarding other versions on the system will be added in the future, although some tips on using other versions will be added in the [Using Postman](https://github.com/MYF95/crm-api-agilemonkeys/wiki/Postman) page.
+
+## [Quick Start](https://github.com/MYF95/crm-api-agilemonkeys/wiki/Quick-Start)
 
 ## Resources in our API:
 
