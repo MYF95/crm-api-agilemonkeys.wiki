@@ -2,6 +2,8 @@
 
 In here you will find information regarding different resources in our API
 
+## [Quick Start](https://github.com/MYF95/crm-api-agilemonkeys/wiki/Quick-Start)
+
 Initial admin account generated from seeds:
 * Email: admin@test.com
 * Password: password
