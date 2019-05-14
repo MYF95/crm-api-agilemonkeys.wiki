@@ -31,9 +31,44 @@ config.jwt do |jwt|
     ['DELETE', %r{^/logout$}]
   ]
   jwt.expiration_time = 30.minutes.to_i
+end
+config.navigational_formats = []
 ```
+Since we are using the login and logout endpoints, we define where we dispatch the token to. \
+We also took the opportunity to define an expiration_time of 30 mins. \
+The last line removes flash messages functionality from Devise, which we won't use since we are in API only mode.
 
-jwt_blacklist.rb name file is important.
+After adding the basic configuration, we will create a new model using the blacklist revocation strategy. To do so, we first have to generate a new migration:
+
+```
+#20190513155823_create_jwt_blacklist.rb
+class CreateJwtBlacklist < ActiveRecord::Migration[5.2]
+  def change
+    create_table :jwt_blacklist do |t|
+      t.string :jti, null: false
+      t.datetime :exp, null: false
+    end
+    add_index :jwt_blacklist, :jti
+  end
+end
+```
+And create a new file with the name jwt_blacklist.rb as the model for this strategy:
+```
+# /app/models/jwt_blacklist.rb
+class JWTBlacklist < ApplicationRecord
+  include Devise::JWT::RevocationStrategies::Blacklist
+  self.table_name = 'jwt_blacklist'
+end
+```
+Lastly, we configure our User model generated with devise to add the strategy:
+```
+# /app/models/user.rb
+class User < ApplicationRecord
+  devise :database_authenticatable, :registerable, :recoverable, 
+         :rememberable, :validatable, 
+         :jwt_authenticatable, jwt_revocation_strategy: JWTBlacklist
+end
+```
 
 ### Using the token from Devise-JWT
 [Github issue regarding the usage of Devise-JWT token](https://github.com/waiting-for-dev/devise-jwt/issues/76
