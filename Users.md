@@ -15,7 +15,33 @@ Users on the api, where a user can manage customer information. To be able to us
 
 ## Devise generated endpoints
 ### GET /login
+Returns no_content response. Not in use right now.
+
 ### POST /login
+Returns a token used as Authorization throughout the system. Requires a valid email and corresponding password to be able to login. The json format used to send this information is as follows:
+```
+{  
+   "user":{  
+      "email":"valid@email.com",
+      "password":"password"
+   }
+}
+````
+The response should have the following format:
+
+```
+{  
+   "user":{  
+      "id":"1",
+      "email":"valid@email.com",
+      "created_at":"timestamp",
+      "updated_at":"timestamp"
+   },
+   "token":"Authentication token"
+}
+```
+Token is set to expire at **30 mins**, after which another login should be performed.
+
 ### DELETE /logout
 ### POST /signup
 
