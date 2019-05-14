@@ -1,5 +1,6 @@
 # Users
-Users on the api, where a user can manage customer information. To be able to use api functionality, a user must first create a new account to obtain authorization in the system.
+Users on the api, where a user can manage customer information. \
+To be able to use api functionality, a user must first create a new account to obtain authorization in the system.
 
 ## User attributes:
 * id `integer`: Unique identifier. Provided by default by rails
@@ -18,7 +19,9 @@ Users on the api, where a user can manage customer information. To be able to us
 Returns no_content response. Not in use right now.
 
 ### POST /login
-Returns a token used as Authorization throughout the system. Requires a valid email and corresponding password to be able to login. The json format used to send this information is as follows:
+Returns a token used as Authorization throughout the system. \
+Requires a valid email and corresponding password to be able to login. \
+The json format used to send this information is as follows:
 ```
 {  
    "user":{  
@@ -31,15 +34,10 @@ The response should have the following format:
 
 ```
 {  
-   "user":{  
-      "id":"1",
-      "email":"valid@email.com",
-      "created_at":"timestamp",
-      "updated_at":"timestamp"
-   },
    "token":"Authentication token"
 }
 ```
+Where the Authentication token is meant to be attached in the Authorization header. \
 Token is set to expire at **30 mins**, after which another login should be performed.
 
 ### DELETE /logout
