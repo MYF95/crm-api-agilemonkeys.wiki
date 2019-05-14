@@ -4,7 +4,8 @@ To be able to use api functionality, a user must first create a new account to o
 User management can only be done by admin users. \
 An initial admin user with the credentials: 
 * email: admin@test.com
-* password: password \
+* password: password 
+\
 is provided for testing purposes in the initial seeding of the database.
 
 ## User attributes:
