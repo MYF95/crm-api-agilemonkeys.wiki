@@ -14,5 +14,14 @@ Other resources:
 * [Using Postman](https://github.com/MYF95/crm-api-agilemonkeys/wiki/Postman)
 * [Development Handbook](https://github.com/MYF95/crm-api-agilemonkeys/wiki/Development-Handbook)
 
+Additional gems used in the project:
+* [Devise](https://github.com/plataformatec/devise)
+* [Devise-JWT](https://github.com/waiting-for-dev/devise-jwt)
+* [Pry](https://github.com/pry/pry)
+* [Dotenv](https://github.com/bkeepers/dotenv)
+* [Factory_bot_rails](https://github.com/thoughtbot/factory_bot_rails)
+* [Shoulda-matchers](https://github.com/thoughtbot/shoulda-matchers)
+* [Database_cleaner](https://github.com/DatabaseCleaner/database_cleaner)
+
 ### TODO List:
 [TODO List](https://github.com/MYF95/crm-api-agilemonkeys/wiki/TODO-List)
